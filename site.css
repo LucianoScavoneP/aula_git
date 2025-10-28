@@ -1,0 +1,25 @@
+        .button{
+            background-color: #4ca;
+            border: none;
+            color: white;
+            padding: 15px 32px;
+            font-size: 16px;
+            margin-left: 1120px;
+            cursor: pointer;
+        }
+
+        p{
+            font-size: 50px;
+             color: darkorange; 
+             font-weight: bold;
+        }
+
+        .luciano {
+            color: black;
+            background-color: white;
+            font-size: 100px;
+        }
+
+        #senac{
+            color: blue;
+        }
